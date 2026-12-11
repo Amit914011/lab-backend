@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "nodemon src/index.js",
     "start": "node src/index.js",
-    "seed": "node src/seeds/seed.js"
+    "seed": "node src/seeds/seed.js",
+    "predev": "npm run seed",
+    "prestart": "npm run seed"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
